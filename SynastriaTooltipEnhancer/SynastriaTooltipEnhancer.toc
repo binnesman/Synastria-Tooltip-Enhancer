@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Synastria Tooltip Enhancer
+## Notes: Enhances tooltips with colored "Item Attuned" text and tier token information for Synastria server
+## Author: Lulleh
+## Version: 1.0
+## SavedVariables: SynastriaTooltipEnhancerDB
+
+SynastriaTooltipEnhancer.lua

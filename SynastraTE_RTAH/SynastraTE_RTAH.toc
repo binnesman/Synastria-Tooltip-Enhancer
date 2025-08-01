@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: SynastraTE_RTAH
+## Notes: Attuned XP flashing for Roll, Trade, and Auction House frames - Synastria Server
+## Author: Lulleh
+## Version: 1.0
+## SavedVariables: 
+
+SynastraTE_RTAH.lua
